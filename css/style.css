@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Alfa+Slab+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&display=swap');
+
+main{
+    font-family: "Chivo", sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+
+body{
+    font-family: "Oswald", sans-serif;
+}
+.logo{
+    width: 50px;
+
+}
+
+
+
+.animation_box{
+    background-color: #ff7300;
+    padding: 1rem;
+    border: solid black;
+    width: 20%;
+    text-align: center;
+    animation-name: myAnimation;
+    animation-iteration-count: infinite;
+    animation-duration: 3s ;
+    animation-delay: 1.5s;
+    animation-fill-mode: forwards;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+}
+
+
+@keyframes myAnimation {
+  from {
+    margin-left: 0px;
+  }
+
+  to {
+    margin-left: 960px;
+  }
+}
+/* töflu stíl */
+
+thead {
+    border: none;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+}
+
+tr {
+    display: block;
+    border-bottom: 1px solid var(--pico-color);
+}
+
+td {
+    display: block;
+    text-align: right;
+}
+
+td::before {
+    content: attr(data-label);
+    float: left;
+}
+
+@media (width > 768px) {
+
+    /*taflan endurgerð*/
+    thead {
+        display: table-header-group;
+        position: relative;
+        width: auto;
+        overflow: visible;
+    }
+    
+    td {
+        display: table-cell;
+        text-align: left;
+    }
+    /* ath! td::before data-label tekið út */
+    td::before {
+        content: none;
+        clear: both;
+    }
+    tr {
+        display: table-row;
+        border-bottom: none;
+    }
+
+
+}
+
+/* töflu stíl end*/
+
+h1{
+    margin-top: var(--pico-spacing);
+}
+input[type=submit]:active{
+    box-shadow: 0px 0px 5px grey;
+    transform: translateY(7px);
+}
+
+input[type=submit]{
+    width: 225px;
+    margin: auto;
+    display: block;
+    box-shadow: 5px 7px 5px gray;
+    transition: all 400ms;
+}
+
+
+
+.icon-pencil{
+    color: white;
+}
+/*icon stílar*/
+
+footer a{
+    text-decoration: none;
+}
+
+footer{
+    font-size: 1rem;
+    padding-top: 3rem;
+    display: flex;
+    justify-content:space-evenly;
+    background-color: black;
+    color: white;
+}
+
+/* menu stílar*/
+
+
+
+nav, nav ul{
+    flex-direction: column;
+}
+
+nav{
+    background-color: rgba(47, 79, 79, 0.783);
+    position: fixed;
+    width: 100%;
+    left: -100%;
+    right: 0;
+    top: 0px;
+    transition: left 250ms;
+    z-index: 3;
+}
+
+.menu-btn{
+    width: 50px;
+    font-size: 1rem;
+    position: fixed;
+    top: 2.5px;
+    right: 0;
+    z-index: 5;
+}
+
+input[type=checkbox]:checked + nav{
+    left: 0;
+}
+
+input[type=checkbox]#menu_toggle{
+    display: none;
+}
+
+@media (width >= 768px) {
+    .menu-btn{
+        display: none;
+    }
+    nav, nav ul{
+        flex-direction: row;
+    }
+    nav{
+        padding: 0 1rem;
+        left: 0;
+    }
+
+    .logo{
+      width: 100px;  
+    }
+}
+
+
+
+/*menu stílar endir*/
+
+
+
+.slideshow{
+  width: 50%;
+  margin: auto;
+
+}
+
+.slides{
+  display: flex;
+  text-align: center;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+
+}
+
+.slides > div{
+  background-color: black;
+  padding: 1em;
+  margin-right: 50px;
+  width: 100%;
+  flex-shrink: 0;
+  scroll-snap-align: start;
+}
+
+.slider{
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.slider a{
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  display: flex;
+  box-shadow: 1px 1px 5px grey;
+  transition: all 400ms;
+}
+
+.slider a:active{
+    box-shadow: 0px 0px 2px grey;
+    transform: translateY(2px);
+}

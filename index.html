@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verkefni1 - Vefhönnun2</title>
+    <link rel="stylesheet" href="css/pico.sand.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="container">
+    
+    <header>
+        <label role="button" for="menu_toggle" class="menu-btn">&#9776;</label>
+        <input type="checkbox" id="menu_toggle">
+        <nav>
+            <ul>
+                <li><strong><img src="myndir/counter-strike-2-seeklogo.svg" alt="Logo" class="logo"></strong></li>
+            </ul>
+            <ul>
+                <li><a href="#" id="formopen"><span class="icon-pencil"></span>Panta CS3</a></li>
+                <li><a href="https://store.steampowered.com/">Steam</a></li>
+                <li><a href="https://www.counter-strike.net/cs2">CS2</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <picture>
+        <source media="(min-width: 1920px)" srcset="myndir/cs_1920.jpg">
+        <source media="(min-width: 1280px)" srcset="myndir/cs_1280.jpg">
+        <source media="(min-width: 768px)" srcset="myndir/cs_768.jpg">
+        <img src="myndir/cs_768.jpg" alt="?">
+
+    </picture>
+    <main>
+        <div class="grid">
+            <article>
+                <h2>Hvað er nýtt að koma í cs3</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iusto, accusantium alias totam esse, ipsam ex autem molestiae quo minus sequi blanditiis? Consequuntur mollitia aliquid repellat incidunt sapiente atque, magnam nam.</p>
+            </article>
+
+            <article>
+                <h2>Hvað er cs3</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam sit magni totam omnis. Voluptatum eaque harum reiciendis dicta eius debitis minus sit ut, fugiat ipsam cumque illum, aspernatur pariatur fugit?</p>
+            </article>
+        </div>
+        <div class="grid">
+            <table class="striped">
+                <thead>
+                    <tr>
+                        <td>Game</td>
+                        <td>Date</td>
+                        <td>Update</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Game">CS3</td>
+                        <td data-label="Date">13/05/2026</td>
+                        <td data-label="Update">Alpha</td>                  
+                    </tr>
+                    <tr>
+                        <td data-label="Game">CS3</td>
+                        <td data-label="Date">10/06/2026</td>
+                        <td data-label="Update">Beta</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Game">CS Legacy</td>
+                        <td data-label="Date">21/09/2026</td>
+                        <td data-label="Update">Beta</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Game">CS3</td>
+                        <td data-label="Date">28/10/2026</td>
+                        <td data-label="Update">Full Release</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div>
+                <h3>Könnun</h3>
+                <form action="">
+                    <label for="nafn">Steam Username:</label>
+                    <input type="text" placeholder="Name" id="nafn" required>
+
+                    <label for="netfang">Netfang:</label>
+                    <input type="email" placeholder="Email" id="netfang" required>
+
+                    <label for="skilabod">Skilaboð:</label>
+                    <textarea id="skilabod" placeholder="Message"></textarea>
+                    
+                    <label>Hefuru spilað cs:go:</label>
+
+                    <div class="grid">
+                        <div>
+                            <label for="1">
+                                <input type="radio" name="radio" id="1">
+                                Já
+                            </label>
+                            
+
+                            <label for="2">
+                                <input type="radio" name="radio" id="2" checked>
+                                Nei
+                            </label>
+                        </div>
+                        <div>
+                            <label for="sel">Hvað er uppahalds cs byssa þín:</label>
+                            <select name="" id="sel">
+                                <option value="">AK47</option>
+                                <option value="">m4a1-s</option>
+                                <option value="">m4a4</option>
+                                <option value="">usp-s</option>
+                                <option value="">AWP</option>
+                                <option value="">Scout</option>
+                                <option value="">NEGEV</option>
+                                <option value="">Deagle</option>
+                                <option value="">Annað</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <input type="submit" value="senda">
+                </form>
+            </div>
+
+        </div>
+    </main>
+    <dialog id="takk">
+        
+    </dialog>
+    <dialog id="form">
+        <article>
+            <header>
+            <button aria-label="Close" rel="prev" id="formclose"></button>
+            <p>
+                <strong>PANTA CS3</strong>
+            </p>
+            </header>
+            <form action="takk" method="get">
+                <label for="user">Steam Username:</label>
+                <input type="text" id="user" placeholder="User" required>
+
+                <label for="pass">Netfang:</label>
+                <input type="email" id="pass" placeholder="Email" required>
+
+                <input type="submit" value="Skrá inn">
+            </form>
+        
+        
+        </article>
+    </dialog>
+
+
+    <div class="slideshow">
+        <div class="slider">
+            <a href="#slide1">Mirage</a>
+            <a href="#slide2">Dust II</a>
+            <a href="#slide3">Inferno</a>
+            <a href="#slide4">Nuke</a>
+        </div>
+        <div class="slides">
+            <div id="slide1">
+                <img src="myndir/mirage.png">
+                <h3>Mirage Callouts</h3>
+            </div>
+            <div id="slide2">
+                <img src="myndir/dust 2.png">
+                <h3>Dust II Callouts</h3>
+            </div>
+            <div id="slide3">
+                <img src="myndir/Inferno.png">
+                <h3>Inferno Callouts</h3>
+            </div>
+            <div id="slide4">
+                <img src="myndir/Nuke.png">
+                <h3>Nuke Callouts</h3>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="animation_box">
+        <h2><strong>PRE ORDER CS3</strong></h2>
+    </div>
+    <footer>
+        <a href="https://www.youtube.com/channel/UCD-6YWTBwjRFHKBDNpbQgyQ"><span class="icon-youtube"> Youtube</span></a>
+        <a href="https://x.com/CounterStrike"><span class="icon-x"> X.com</span></a>
+        <a href="https://store.steampowered.com/app/730/CounterStrike_2/"><span class="icon-steam2"> Steam</span></a>
+    </footer>
+
+
+    <script>
+        const openbutton = document.getElementById("formopen");
+        const closebutton = document.getElementById("formclose");
+        const dialog = document.getElementById("form")
+
+        openbutton.addEventListener("click", function(){
+            dialog.showModal();
+        });
+
+        closebutton.addEventListener("click", function(){
+            dialog.close();
+        });
+    </script>
+</body>
+</html>
